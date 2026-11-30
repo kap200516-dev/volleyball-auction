@@ -1,0 +1,15 @@
+{
+  "name": "volleyball-auction",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time volleyball player auction — 1 admin + 8 team owners. Netlify + MongoDB Atlas.",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "mongodb": "^6.8.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
